@@ -1,0 +1,63 @@
+{
+  "name": "react-native-offline-sync",
+  "version": "0.1.0",
+  "description": "Offline-first sync engine for React Native. Read/write locally with zero latency; changes queue while offline and merge conflict-free when the connection returns. Open-core: free client, paid hosted sync.",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./async-storage": {
+      "types": "./dist/storage/asyncStorage.d.ts",
+      "default": "./dist/storage/asyncStorage.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "react-native",
+    "offline",
+    "offline-first",
+    "sync",
+    "local-first",
+    "crdt",
+    "lww",
+    "conflict-resolution",
+    "replication",
+    "expo"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test",
+    "prepublishOnly": "npm run build && npm test",
+    "example": "cd example && npm start"
+  },
+  "peerDependencies": {
+    "@react-native-async-storage/async-storage": "*",
+    "react": "*",
+    "react-native": "*"
+  },
+  "peerDependenciesMeta": {
+    "@react-native-async-storage/async-storage": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@react-native-async-storage/async-storage": "^1.23.1",
+    "@types/react": "^18.2.0",
+    "react": "^18.3.1",
+    "typescript": "^5.3.0"
+  },
+  "license": "MIT",
+  "author": "hassan00dev@gmail.com",
+  "private": false
+}
