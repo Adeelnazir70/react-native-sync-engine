@@ -123,8 +123,11 @@ const store = new SyncStore({
 });
 ```
 
-The **hosted backend + web dashboard** (manage devices, inspect/repair data,
-auth, retention) is the commercial product — that's the open-core business
+A **runnable reference backend** (zero dependencies) lives in
+[`server/`](./server) — `cd server && npm start` gives you a working
+`/push` + `/pull` server on `http://localhost:4000` to develop against or
+self-host. The **hosted backend + web dashboard** (manage devices, inspect/repair
+data, auth, retention) is the commercial product — that's the open-core business
 model: free client drives adoption, paid sync service is the revenue.
 
 ---
