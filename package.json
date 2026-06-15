@@ -1,5 +1,5 @@
 {
-  "name": "react-native-offline-sync",
+  "name": "react-native-sync-engine",
   "version": "0.1.0",
   "description": "Offline-first sync engine for React Native. Read/write locally with zero latency; changes queue while offline and merge conflict-free when the connection returns. Open-core: free client, paid hosted sync.",
   "main": "dist/index.js",
@@ -59,5 +59,11 @@
   },
   "license": "MIT",
   "author": "hassan00dev@gmail.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "private": false
 }

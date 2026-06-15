@@ -15,7 +15,7 @@ config.resolver.nodeModulesPaths = [
 config.resolver.extraNodeModules = {
   react: path.resolve(projectRoot, 'node_modules/react'),
   'react-native': path.resolve(projectRoot, 'node_modules/react-native'),
-  'react-native-offline-sync': workspaceRoot,
+  'react-native-sync-engine': workspaceRoot,
 };
 
 module.exports = config;

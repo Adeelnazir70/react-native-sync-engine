@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { StyleSheet, Switch, Text, TextInput, TouchableOpacity, View } from 'react-native';
-import { SyncStore, useCollection, useSyncStatus, Doc } from 'react-native-offline-sync';
+import { SyncStore, useCollection, useSyncStatus, Doc } from 'react-native-sync-engine';
 
 interface Todo extends Doc {
   title: string;

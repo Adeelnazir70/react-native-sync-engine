@@ -1,5 +1,5 @@
 /**
- * react-native-offline-sync
+ * react-native-sync-engine
  * Offline-first, local-first sync engine with conflict-free (CRDT) merge.
  * The client is free; pair it with a hosted SyncTransport for cross-device sync.
  */
@@ -14,7 +14,7 @@ export { NetworkController } from './core/network';
 // Storage
 export { MemoryStorage } from './storage/memory';
 export type { StorageAdapter } from './storage/types';
-// Note: AsyncStorageAdapter is exported from 'react-native-offline-sync/async-storage'
+// Note: AsyncStorageAdapter is exported from 'react-native-sync-engine/async-storage'
 // so apps that don't use it never bundle AsyncStorage.
 
 // Transport

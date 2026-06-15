@@ -6,7 +6,7 @@ import {
   NetworkController,
   MemoryStorage,
   InMemorySyncServer,
-} from 'react-native-offline-sync';
+} from 'react-native-sync-engine';
 import { DevicePanel } from './DevicePanel';
 
 // One shared in-memory "backend" that both devices sync through.

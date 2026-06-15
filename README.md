@@ -44,7 +44,7 @@ device converges to the same result regardless of order, with no central locking
 import {
   SyncStore, MemoryStorage, InMemorySyncServer,
   SyncProvider, useCollection, useSyncStatus,
-} from 'react-native-offline-sync';
+} from 'react-native-sync-engine';
 
 const store = new SyncStore({
   storage: new MemoryStorage(),            // or AsyncStorageAdapter for persistence
@@ -99,7 +99,7 @@ Everyone converges to:  "Buy milk", done ✓     ← both edits kept
 
 ```tsx
 // npx expo install @react-native-async-storage/async-storage
-import { AsyncStorageAdapter } from 'react-native-offline-sync/async-storage';
+import { AsyncStorageAdapter } from 'react-native-sync-engine/async-storage';
 
 const store = new SyncStore({ storage: new AsyncStorageAdapter(), transport });
 ```
@@ -115,7 +115,7 @@ The client talks to any `SyncTransport`. `HttpSyncTransport` expects a server
 exposing `POST /push` and `GET /pull?cursor=`:
 
 ```tsx
-import { HttpSyncTransport } from 'react-native-offline-sync';
+import { HttpSyncTransport } from 'react-native-sync-engine';
 
 const store = new SyncStore({
   storage: new AsyncStorageAdapter(),
@@ -147,7 +147,7 @@ same task, toggle back Online, and watch them merge — with a live "server trut
 panel.
 
 ```bash
-cd react-native-offline-sync && npm install
+cd react-native-sync-engine && npm install
 cd example && npm install && npm start    # press i / a / w
 ```
 

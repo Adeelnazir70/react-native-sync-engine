@@ -5,7 +5,7 @@
  *     npx expo install @react-native-async-storage/async-storage
  *
  * Usage:
- *     import { AsyncStorageAdapter } from 'react-native-offline-sync/async-storage';
+ *     import { AsyncStorageAdapter } from 'react-native-sync-engine/async-storage';
  *     const store = new SyncStore({ storage: new AsyncStorageAdapter() });
  */
 import AsyncStorage from '@react-native-async-storage/async-storage';
