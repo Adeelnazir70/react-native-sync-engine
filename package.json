@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "description": "Offline-first sync engine for React Native. Read/write locally with zero latency; changes queue while offline and merge conflict-free when the connection returns. Open-core: free client, paid hosted sync.",
   "main": "dist/index.js",
-  "module": "dist/index.js",
   "types": "dist/index.d.ts",
   "exports": {
     ".": {
@@ -18,6 +17,7 @@
   "files": [
     "dist",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "sideEffects": false,
@@ -43,7 +43,7 @@
   },
   "peerDependencies": {
     "@react-native-async-storage/async-storage": "*",
-    "react": "*",
+    "react": ">=18.0.0",
     "react-native": "*"
   },
   "peerDependenciesMeta": {

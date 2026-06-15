@@ -1,5 +1,9 @@
 # React Native Offline Sync
 
+[![npm version](https://img.shields.io/npm/v/react-native-sync-engine.svg)](https://www.npmjs.com/package/react-native-sync-engine)
+[![CI](https://github.com/Adeelnazir70/react-native-sync-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Adeelnazir70/react-native-sync-engine/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/react-native-sync-engine.svg)](./LICENSE)
+
 An **offline-first sync engine** for React Native. Read and write data **locally
 with zero latency**; changes queue while offline and **merge conflict-free** when
 the connection returns — even if two devices changed the same record.
